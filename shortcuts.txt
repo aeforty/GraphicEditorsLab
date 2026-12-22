@@ -1,2 +1,4 @@
 Ctrl+Z : Undo
 Ctrl+Y : Redo
+Ctrl+S : Save
+Ctrl+B : Brush Tool
